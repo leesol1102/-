@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 리블리",
+  "description": "체험단 매칭 서비스와 퍼스널컬러 진단, AI 타로, 체형 스타일링 분석이 포함된 올인원 마케팅 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
